@@ -1,0 +1,49 @@
+---
+title: "Warm-up mini-report Mosquitoes"
+author: "Cecily Tornow"
+date: "2025-09-16"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+#ABSTRACT
+# BACKGROUND
+
+Fill in text here for background info on WNV system, bleed meal DNA extractions, PCR, squencing, etc.
+
+```{r viremia}
+
+```
+
+## MAJOR QUESTIONS
+
+Fill in here question we want to answer...
+
+# METHODS
+
+##NAME OF FIRST ANLYSIS
+```{r analsys1}
+
+```
+##NAME OF SECOND ANALYSIS
+```{r plot}
+
+```
+
+## FORMAL ANALYSIS
+
+
+# DESCUSION
+#CONCLUSION
+
+## Including Plots
+
+You can also embed plots, for example:
+
+```{r pressure, echo=FALSE}
+plot(pressure)
+```
+
+Note that the `echo = FALSE` parameter was added to the code chunk to prevent printing of the R code that generated the plot.
