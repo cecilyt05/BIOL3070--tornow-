@@ -66,7 +66,7 @@ arrows(duration$lo, bp, duration$hi, bp,
 # STUDY QUESTION and HYPOTHESIS
 
 ## Questions  
-Fill in here, the question we want to answer... e.g. What bird species is acting as WNV amplifying host in Salt Lake City?
+What bird species is acting as West Nile Virus amplifying host in Salt Lake City, Utah?
 
 ## Hypothesis 
 Fill in hypothesis... e.g. House finches are acting as important amplifying hosts of WNV in Salt Lake City.

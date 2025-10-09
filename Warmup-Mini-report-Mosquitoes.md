@@ -93,8 +93,8 @@ arrows(duration$lo, bp, duration$hi, bp,
 
 ## Questions
 
-Fill in here, the question we want to answer… e.g. What bird species is
-acting as WNV amplifying host in Salt Lake City?
+What bird species is acting as West Nile Virus amplifying host in Salt
+Lake City, Utah?
 
 ## Hypothesis
 
